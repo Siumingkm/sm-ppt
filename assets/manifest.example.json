@@ -1,0 +1,15 @@
+{
+  "title": "示例：学生干部培训（节选 7 页）",
+  "minutes": 20,
+  "genre": "lecture",
+  "partial": true,
+  "slides": [
+    {"page": 1, "type": "cover",   "image": "assets/s01-cover.png",   "note_chars": 90,  "bullet_lines": 3},
+    {"page": 2, "type": "toc",     "image": "assets/s02-toc.png",     "note_chars": 110, "bullet_lines": 5},
+    {"page": 3, "type": "section", "image": "assets/s03-section.png", "note_chars": 80,  "bullet_lines": 1},
+    {"page": 4, "type": "content", "image": "assets/s04-role.png",    "note_chars": 320, "bullet_lines": 4},
+    {"page": 5, "type": "data",    "image": null,                     "note_chars": 300, "bullet_lines": 3},
+    {"page": 6, "type": "content", "image": null,                     "note_chars": 280, "bullet_lines": 5},
+    {"page": 7, "type": "closing", "image": "assets/s07-closing.png", "note_chars": 60,  "bullet_lines": 1}
+  ]
+}
