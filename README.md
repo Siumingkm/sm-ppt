@@ -1,5 +1,8 @@
 # SM-PPT
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-1F4E5F.svg)](LICENSE)
+[![Release](https://img.shields.io/badge/release-v1.0.0-4A8798.svg)](https://github.com/Siumingkm/sm-ppt/releases)
+
 一个给 AI Agent 用的演示文稿（PPT / 幻灯片）制作技能：**先把讲稿写对，再把页面做对。**
 
 做 PPT 真正的成本不在排版，在"讲什么"和"讲多久"。这个技能把这件事拆成五个确认闸，每个闸都有明确的交付物和通过标准，不让 agent 一口气生成四十页然后发现方向全错。
@@ -40,7 +43,8 @@ sm-ppt/
 ├── scripts/
 │   ├── word_budget.py                时长 / 字数 / 页数 / 每页备注字数 三向换算
 │   └── deck_check.py                 制作清单体检：结构页配图、行数上限、备注分布、时长匹配
-└── assets/manifest.example.json      deck_check 的输入示例
+├── assets/manifest.example.json      deck_check 的输入示例
+└── examples/                         5 页脱敏样张：逐页文字、清单与五张配图
 ```
 
 ## 安装
@@ -70,6 +74,16 @@ python scripts/deck_check.py assets/manifest.example.json
 ```
 
 `word_budget.py` 的体裁参数：`party`（党课/正式讲话）、`lecture`（培训授课）、`report`（工作汇报）、`demo`（说课/路演）、`roundtable`（座谈圆桌）。
+
+## 示例
+
+`examples/` 里有一份 5 页脱敏样张，可以直接看"五道闸跑完之后成品长什么样"：
+
+- `examples/sample-deck.md` — 逐页文字稿：页面文字、配图说明、可照读备注
+- `examples/sample-manifest.json` — 对应清单，跑 `python scripts/deck_check.py examples/sample-manifest.json` 复核
+- `examples/images/` — 五张配图，手绘线稿加淡彩，共用一套三色
+
+结构页四类各一张主视觉且都不是装饰图；内容页只有 3 行要点，长解释全部进备注；五张图只取深青、浅青、暖米三色。
 
 ## 设计主张
 
