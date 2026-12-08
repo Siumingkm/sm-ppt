@@ -1,0 +1,13 @@
+{
+  "title": "示例：新教师入职培训（节选 5 页）",
+  "minutes": 20,
+  "genre": "lecture",
+  "partial": true,
+  "slides": [
+    {"page": 1, "type": "cover",   "image": "images/01-cover.jpg",   "note_chars": 90,  "bullet_lines": 3},
+    {"page": 2, "type": "toc",     "image": "images/02-toc.jpg",     "note_chars": 137, "bullet_lines": 4},
+    {"page": 3, "type": "section", "image": "images/03-section.jpg", "note_chars": 59,  "bullet_lines": 1},
+    {"page": 4, "type": "content", "image": "images/04-content.jpg", "note_chars": 407, "bullet_lines": 3},
+    {"page": 5, "type": "closing", "image": "images/05-closing.jpg", "note_chars": 60,  "bullet_lines": 2}
+  ]
+}
